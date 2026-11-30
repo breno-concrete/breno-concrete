@@ -9,16 +9,16 @@
   <text x="38" y="68" fill="#EDEDED">git log -5</text>
   <text x="420" y="68" fill="#00FF41">$</text>
   <text x="442" y="68" fill="#EDEDED">langs --bytes</text>
-  <text x="16" y="96" fill="#8B8B8B">270795a</text>
-  <text x="112" y="96" fill="#EDEDED">docs(experimento-01):…</text>
-  <text x="16" y="124" fill="#8B8B8B">631e1a5</text>
-  <text x="112" y="124" fill="#EDEDED">docs(experimento-01):…</text>
-  <text x="16" y="152" fill="#8B8B8B">791f0ec</text>
-  <text x="112" y="152" fill="#EDEDED">Week 3, Nov 24: Compa…</text>
-  <text x="16" y="180" fill="#8B8B8B">bcf1d99</text>
-  <text x="112" y="180" fill="#EDEDED">Point the previous-pl…</text>
-  <text x="16" y="208" fill="#8B8B8B">27ca9e0</text>
-  <text x="112" y="208" fill="#EDEDED">Register experiment 0…</text>
+  <text x="16" y="96" fill="#8B8B8B">b95d5a0</text>
+  <text x="112" y="96" fill="#EDEDED">test(mobile/e2e): atu…</text>
+  <text x="16" y="124" fill="#8B8B8B">b193d5e</text>
+  <text x="112" y="124" fill="#EDEDED">test(mobile/e2e): atu…</text>
+  <text x="16" y="152" fill="#8B8B8B">3635c20</text>
+  <text x="112" y="152" fill="#EDEDED">fix(mobile): formulár…</text>
+  <text x="16" y="180" fill="#8B8B8B">a0cde22</text>
+  <text x="112" y="180" fill="#EDEDED">feat(mobile): aba Che…</text>
+  <text x="16" y="208" fill="#8B8B8B">4048e90</text>
+  <text x="112" y="208" fill="#EDEDED">feat(mobile): redesen…</text>
   <text x="420" y="96" fill="#EDEDED">Python</text>
   <rect x="550" y="84" width="130" height="12" fill="#222222"/>
   <rect x="550" y="84" width="120.9" height="12" fill="#EDEDED"/>
