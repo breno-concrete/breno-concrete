@@ -9,16 +9,16 @@
   <text x="38" y="68" fill="#EDEDED">git log -5</text>
   <text x="420" y="68" fill="#00FF41">$</text>
   <text x="442" y="68" fill="#EDEDED">langs --bytes</text>
-  <text x="16" y="96" fill="#8B8B8B">676a049</text>
-  <text x="112" y="96" fill="#EDEDED">Week 6, Dec 18: wildc…</text>
-  <text x="16" y="124" fill="#8B8B8B">dd86d7d</text>
-  <text x="112" y="124" fill="#EDEDED">Week 6, Dec 17: gener…</text>
-  <text x="16" y="152" fill="#8B8B8B">5012137</text>
-  <text x="112" y="152" fill="#EDEDED">Merge pull request #1…</text>
-  <text x="16" y="180" fill="#8B8B8B">1f242b8</text>
-  <text x="112" y="180" fill="#EDEDED">Merge pull request #1…</text>
-  <text x="16" y="208" fill="#8B8B8B">c3f8791</text>
-  <text x="112" y="208" fill="#EDEDED">build: NullAway no pa…</text>
+  <text x="16" y="96" fill="#8B8B8B">314be9f</text>
+  <text x="112" y="96" fill="#EDEDED">Week 7, Dec 22-23: im…</text>
+  <text x="16" y="124" fill="#8B8B8B">481bc1c</text>
+  <text x="112" y="124" fill="#EDEDED">Week 7, Dec 22: day p…</text>
+  <text x="16" y="152" fill="#8B8B8B">676a049</text>
+  <text x="112" y="152" fill="#EDEDED">Week 6, Dec 18: wildc…</text>
+  <text x="16" y="180" fill="#8B8B8B">dd86d7d</text>
+  <text x="112" y="180" fill="#EDEDED">Week 6, Dec 17: gener…</text>
+  <text x="16" y="208" fill="#8B8B8B">5012137</text>
+  <text x="112" y="208" fill="#EDEDED">Merge pull request #1…</text>
   <text x="420" y="96" fill="#EDEDED">Python</text>
   <rect x="550" y="84" width="130" height="12" fill="#222222"/>
   <rect x="550" y="84" width="119.6" height="12" fill="#EDEDED"/>
