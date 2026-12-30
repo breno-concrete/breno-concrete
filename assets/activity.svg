@@ -9,16 +9,16 @@
   <text x="38" y="68" fill="#EDEDED">git log -5</text>
   <text x="420" y="68" fill="#00FF41">$</text>
   <text x="442" y="68" fill="#EDEDED">langs --bytes</text>
-  <text x="16" y="96" fill="#8B8B8B">c88fc9b</text>
-  <text x="112" y="96" fill="#EDEDED">feat(rodada): resumab…</text>
-  <text x="16" y="124" fill="#8B8B8B">a4bae84</text>
-  <text x="112" y="124" fill="#EDEDED">feat(piloto): measure…</text>
-  <text x="16" y="152" fill="#8B8B8B">40674f7</text>
-  <text x="112" y="152" fill="#EDEDED">feat(ollama): classif…</text>
-  <text x="16" y="180" fill="#8B8B8B">e4b53d5</text>
-  <text x="112" y="180" fill="#EDEDED">feat(dados): read MAS…</text>
-  <text x="16" y="208" fill="#8B8B8B">5e91344</text>
-  <text x="112" y="208" fill="#EDEDED">test(avaliacao): thre…</text>
+  <text x="16" y="96" fill="#8B8B8B">d20af37</text>
+  <text x="112" y="96" fill="#EDEDED">Week 8, Dec 29: domai…</text>
+  <text x="16" y="124" fill="#8B8B8B">e2bbae2</text>
+  <text x="112" y="124" fill="#EDEDED">Week 8, Dec 27: enum …</text>
+  <text x="16" y="152" fill="#8B8B8B">c88fc9b</text>
+  <text x="112" y="152" fill="#EDEDED">feat(rodada): resumab…</text>
+  <text x="16" y="180" fill="#8B8B8B">a4bae84</text>
+  <text x="112" y="180" fill="#EDEDED">feat(piloto): measure…</text>
+  <text x="16" y="208" fill="#8B8B8B">40674f7</text>
+  <text x="112" y="208" fill="#EDEDED">feat(ollama): classif…</text>
   <text x="420" y="96" fill="#EDEDED">Python</text>
   <rect x="550" y="84" width="130" height="12" fill="#222222"/>
   <rect x="550" y="84" width="119.6" height="12" fill="#EDEDED"/>
